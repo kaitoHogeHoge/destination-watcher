@@ -2,33 +2,45 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-11-30T11:26:10+09:00",
-  "attempted_at": "2026-11-30T11:26:10+09:00",
+  "updated_at": "2026-12-01T18:44:10+09:00",
+  "attempted_at": "2026-12-01T18:44:10+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_003.html",
-    "mofa_updated": "2026/11/30 10:55:57",
+    "mofa_updated": "2026/12/01 18:21:00",
     "mofa_code": "0082",
     "notices": [
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "広域・スポット情報"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "広域・スポット情報"
+      },
       {
         "date": "2026-11-17",
         "title": "当館代表電話の不通（11月21日（土）午前9時～10時半）",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169084",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-11-04",
-        "title": "北朝鮮によるミサイル発射",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=168755",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-11-04",
-        "title": "北朝鮮による未詳発射体発射（第１報）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=168754",
         "kind": "領事メール"
       }
     ],

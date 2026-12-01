@@ -2,17 +2,42 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-11-30T11:26:10+09:00",
-  "attempted_at": "2026-11-30T11:26:10+09:00",
+  "updated_at": "2026-12-01T18:44:10+09:00",
+  "attempted_at": "2026-12-01T18:44:10+09:00",
   "error": null,
   "data": {
     "level": 3,
     "infection_level": 0,
     "title": "タイの危険情報【一部地域の危険レベル引下げ】",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_007.html",
-    "mofa_updated": "2026/11/30 10:55:56",
+    "mofa_updated": "2026/12/01 18:20:59",
     "mofa_code": "0066",
-    "notices": [],
+    "notices": [
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "広域・スポット情報"
+      },
+      {
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "kind": "広域・スポット情報"
+      }
+    ],
     "links": [
       {
         "label": "安全対策基礎データ",

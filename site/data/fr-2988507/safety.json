@@ -2,45 +2,45 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-11-30T11:26:10+09:00",
-  "attempted_at": "2026-11-30T11:26:10+09:00",
+  "updated_at": "2026-12-01T18:44:10+09:00",
+  "attempted_at": "2026-12-01T18:44:10+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/11/30 10:58:14",
+    "mofa_updated": "2026/12/01 18:38:43",
     "mofa_code": "0033",
     "notices": [
       {
-        "date": "2026-11-28",
-        "title": "デモ等に関する注意喚起（11月28日）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169257",
+        "date": "2026-12-01",
+        "title": "デモ等に関する注意喚起（12月1日）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169286",
         "kind": "領事メール"
       },
       {
-        "date": "2026-11-27",
-        "title": "11月28日のデモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169253",
+        "date": "2026-12-01",
+        "title": "12月1日のストライキ等に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169285",
         "kind": "領事メール"
       },
       {
-        "date": "2026-11-27",
-        "title": "１１月２８日（土）に予定されているデモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169252",
+        "date": "2026-12-01",
+        "title": "12月1日のストライキ等に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169284",
         "kind": "領事メール"
       },
       {
-        "date": "2026-11-27",
-        "title": "11月28日のデモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169251",
+        "date": "2026-12-01",
+        "title": "１２月１日（火）に予定されているストライキ・デモ等に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169277",
         "kind": "領事メール"
       },
       {
-        "date": "2026-11-26",
-        "title": "クリスマス・シーズン等を控えた安全上の注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169230",
+        "date": "2026-12-01",
+        "title": "年末年始を利用して海外に渡航される方への注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "領事メール"
       }
     ],
