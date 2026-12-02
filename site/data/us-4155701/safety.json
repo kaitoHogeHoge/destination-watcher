@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-01T18:44:10+09:00",
-  "attempted_at": "2026-12-01T18:44:10+09:00",
+  "updated_at": "2026-12-03T01:34:49+09:00",
+  "attempted_at": "2026-12-03T01:34:49+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/01 18:21:57",
+    "mofa_updated": "2026/12/03 01:17:13",
     "mofa_code": "1000",
     "notices": [
       {
