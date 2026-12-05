@@ -2,8 +2,8 @@
   "source": "exchange",
   "provider": "frankfurter",
   "status": "ok",
-  "updated_at": "2026-12-04T19:30:54+09:00",
-  "attempted_at": "2026-12-04T19:30:54+09:00",
+  "updated_at": "2026-12-05T11:45:44+09:00",
+  "attempted_at": "2026-12-05T11:45:44+09:00",
   "error": null,
   "data": {
     "currency": "GBP",
@@ -1179,6 +1179,10 @@
       {
         "date": "2026-12-03",
         "jpy": 208.17
+      },
+      {
+        "date": "2026-12-04",
+        "jpy": 208.54
       }
     ]
   },
