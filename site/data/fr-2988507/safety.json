@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-07T11:15:24+09:00",
-  "attempted_at": "2026-12-07T11:15:24+09:00",
+  "updated_at": "2026-12-08T15:58:58+09:00",
+  "attempted_at": "2026-12-08T15:58:58+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/12/07 10:53:37",
+    "mofa_updated": "2026/12/08 15:43:40",
     "mofa_code": "0033",
     "notices": [
+      {
+        "date": "2026-12-07",
+        "title": "年末年始期間中の当館業務・２０２７年（令和９年の）休館日等のご案内",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169426",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-04",
         "title": "年末年始期間中の当館業務・２０２７年（令和９年の）休館日等のご案内",
@@ -35,12 +41,6 @@
         "date": "2026-12-01",
         "title": "12月1日のストライキ等に関する注意喚起",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169284",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "１２月１日（火）に予定されているストライキ・デモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169277",
         "kind": "領事メール"
       }
     ],

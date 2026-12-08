@@ -2,8 +2,8 @@
   "source": "exchange",
   "provider": "frankfurter",
   "status": "ok",
-  "updated_at": "2026-12-07T11:15:24+09:00",
-  "attempted_at": "2026-12-07T11:15:24+09:00",
+  "updated_at": "2026-12-08T15:58:58+09:00",
+  "attempted_at": "2026-12-08T15:58:58+09:00",
   "error": null,
   "data": {
     "currency": "KRW",
@@ -1139,6 +1139,10 @@
       {
         "date": "2026-12-04",
         "jpy": 0.12202
+      },
+      {
+        "date": "2026-12-07",
+        "jpy": 0.12225
       }
     ]
   },
