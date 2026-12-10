@@ -2,45 +2,45 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-09T14:19:29+09:00",
-  "attempted_at": "2026-12-09T14:19:29+09:00",
+  "updated_at": "2026-12-10T18:12:09+09:00",
+  "attempted_at": "2026-12-10T18:12:09+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_003.html",
-    "mofa_updated": "2026/12/09 13:46:02",
+    "mofa_updated": "2026/12/10 17:46:02",
     "mofa_code": "0082",
     "notices": [
       {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "date": "2026-12-10",
+        "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射について(第2報)",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169493",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+        "date": "2026-12-10",
+        "title": "北朝鮮による弾道ミサイルの可能性があるものの発射（第２報）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169492",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "広域・スポット情報"
+        "date": "2026-12-10",
+        "title": "北朝鮮によるミサイル発射（第２報）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169491",
+        "kind": "領事メール"
       },
       {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "広域・スポット情報"
+        "date": "2026-12-10",
+        "title": "北朝鮮による未詳の発射体発射（第１報）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169490",
+        "kind": "領事メール"
       },
       {
-        "date": "2026-11-17",
-        "title": "当館代表電話の不通（11月21日（土）午前9時～10時半）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169084",
+        "date": "2026-12-10",
+        "title": "北朝鮮によるミサイル発射（第１報）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169489",
         "kind": "領事メール"
       }
     ],
