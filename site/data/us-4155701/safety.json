@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-10T18:12:09+09:00",
-  "attempted_at": "2026-12-10T18:12:09+09:00",
+  "updated_at": "2026-12-11T19:46:39+09:00",
+  "attempted_at": "2026-12-11T19:46:39+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/10 17:46:51",
+    "mofa_updated": "2026/12/11 19:26:54",
     "mofa_code": "1000",
     "notices": [
+      {
+        "date": "2026-12-11",
+        "title": "ホリデーシーズンにおける安全対策等",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169514",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-03",
         "title": "【注意喚起】G20首脳会合開催に伴う交通規制及び交通渋滞への注意喚起",
@@ -30,12 +36,6 @@
         "title": "年末年始を利用して海外に渡航される方への注意喚起",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "広域・スポット情報"
       },
       {
         "date": "2026-12-01",

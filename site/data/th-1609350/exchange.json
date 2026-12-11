@@ -2,8 +2,8 @@
   "source": "exchange",
   "provider": "frankfurter",
   "status": "ok",
-  "updated_at": "2026-12-10T18:12:09+09:00",
-  "attempted_at": "2026-12-10T18:12:09+09:00",
+  "updated_at": "2026-12-11T19:46:39+09:00",
+  "attempted_at": "2026-12-11T19:46:39+09:00",
   "error": null,
   "data": {
     "currency": "THB",
@@ -1171,6 +1171,10 @@
       {
         "date": "2026-12-09",
         "jpy": 4.7579
+      },
+      {
+        "date": "2026-12-10",
+        "jpy": 4.7593
       }
     ]
   },
