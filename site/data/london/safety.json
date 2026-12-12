@@ -2,18 +2,24 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-11T19:46:39+09:00",
-  "attempted_at": "2026-12-11T19:46:39+09:00",
+  "updated_at": "2026-12-12T19:53:31+09:00",
+  "attempted_at": "2026-12-12T19:53:31+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_154.html",
-    "mofa_updated": "2026/12/11 19:27:58",
+    "mofa_updated": "2026/12/12 19:37:56",
     "mofa_code": "0044",
     "notices": [
       {
+        "date": "2026-12-12",
+        "title": "【注意喚起】ロンドン市内中心部での複数の抗議活動の実施（１２月１２日（土））",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169543",
+        "kind": "領事メール"
+      },
+      {
         "date": "2026-12-01",
         "title": "年末年始を利用して海外に渡航される方への注意喚起",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
@@ -36,12 +42,6 @@
         "title": "年末年始を利用して海外に渡航される方への注意喚起",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "広域・スポット情報"
-      },
-      {
-        "date": "2026-11-20",
-        "title": "【注意喚起】英国での学生等による抗議活動（１１月２０日（金））",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169131",
-        "kind": "領事メール"
       }
     ],
     "links": [

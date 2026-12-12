@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-11T19:46:39+09:00",
-  "attempted_at": "2026-12-11T19:46:39+09:00",
+  "updated_at": "2026-12-12T19:53:31+09:00",
+  "attempted_at": "2026-12-12T19:53:31+09:00",
   "error": null,
   "data": {
     "level": 3,
     "infection_level": 0,
     "title": "タイの危険情報【一部地域の危険レベル引下げ】",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_007.html",
-    "mofa_updated": "2026/12/11 19:25:58",
+    "mofa_updated": "2026/12/12 19:35:58",
     "mofa_code": "0066",
     "notices": [
+      {
+        "date": "2026-12-11",
+        "title": "チェンマイ県ドイサケット郡メーポーン町域内におけるトラ目撃情報について",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169527",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-01",
         "title": "年末年始を利用して海外に渡航される方への注意喚起",

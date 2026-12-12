@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-11T19:46:39+09:00",
-  "attempted_at": "2026-12-11T19:46:39+09:00",
+  "updated_at": "2026-12-12T19:53:31+09:00",
+  "attempted_at": "2026-12-12T19:53:31+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_165.html",
-    "mofa_updated": "2026/12/11 19:28:26",
+    "mofa_updated": "2026/12/12 19:38:24",
     "mofa_code": "0049",
     "notices": [
+      {
+        "date": "2026-12-12",
+        "title": "【安全情報】12月12日（土）デモに関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169539",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-02",
         "title": "２０２６年度　海外進出日系企業拠点数調査のご協力のお願い",
@@ -30,12 +36,6 @@
         "title": "年末年始を利用して海外に渡航される方への注意喚起",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "広域・スポット情報"
       },
       {
         "date": "2026-12-01",
