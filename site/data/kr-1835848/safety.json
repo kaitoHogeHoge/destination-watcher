@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-13T17:59:24+09:00",
-  "attempted_at": "2026-12-13T17:59:24+09:00",
+  "updated_at": "2026-12-14T18:21:30+09:00",
+  "attempted_at": "2026-12-14T18:21:30+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_003.html",
-    "mofa_updated": "2026/12/13 17:25:59",
+    "mofa_updated": "2026/12/14 18:01:06",
     "mofa_code": "0082",
     "notices": [
       {
