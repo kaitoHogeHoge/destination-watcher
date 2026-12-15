@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-14T18:21:30+09:00",
-  "attempted_at": "2026-12-14T18:21:30+09:00",
+  "updated_at": "2026-12-16T00:15:46+09:00",
+  "attempted_at": "2026-12-16T00:15:46+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_166.html",
-    "mofa_updated": "2026/12/14 18:03:30",
+    "mofa_updated": "2026/12/16 00:03:42",
     "mofa_code": "0047",
     "notices": [
       {
@@ -36,12 +36,6 @@
         "title": "年末年始を利用して海外に渡航される方への注意喚起",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "広域・スポット情報"
-      },
-      {
-        "date": "2026-11-16",
-        "title": "欧米等でのテロ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C053.html",
-        "kind": "領事メール"
       }
     ],
     "links": [

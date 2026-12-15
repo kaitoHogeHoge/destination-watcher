@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-14T18:21:30+09:00",
-  "attempted_at": "2026-12-14T18:21:30+09:00",
+  "updated_at": "2026-12-16T00:15:46+09:00",
+  "attempted_at": "2026-12-16T00:15:46+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/12/14 18:03:35",
+    "mofa_updated": "2026/12/16 00:03:47",
     "mofa_code": "0033",
     "notices": [
+      {
+        "date": "2026-12-15",
+        "title": "海外安全対策情報【フランス】　2026年7月～9月",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169559",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-09",
         "title": "ロニー・スー・ボワ市所在の水泳施設における火災発生",
@@ -35,12 +41,6 @@
         "date": "2026-12-04",
         "title": "年末年始期間中の当館業務・２０２７年（令和９年の）休館日等のご案内",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169376",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "デモ等に関する注意喚起（12月1日）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169286",
         "kind": "領事メール"
       }
     ],

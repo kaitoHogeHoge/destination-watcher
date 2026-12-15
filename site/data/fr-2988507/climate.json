@@ -1,10 +1,10 @@
 {
   "source": "climate",
   "provider": "open-meteo",
-  "status": "error",
-  "updated_at": "2026-11-14T01:31:58+09:00",
-  "attempted_at": "2026-12-14T18:21:30+09:00",
-  "error": "通信に失敗しました（タイムアウト）",
+  "status": "ok",
+  "updated_at": "2026-12-16T00:15:46+09:00",
+  "attempted_at": "2026-12-16T00:15:46+09:00",
+  "error": null,
   "data": {
     "period": "2016〜2025年の平均",
     "months": [
