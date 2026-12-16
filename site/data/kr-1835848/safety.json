@@ -2,17 +2,29 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-16T00:15:46+09:00",
-  "attempted_at": "2026-12-16T00:15:46+09:00",
+  "updated_at": "2026-12-16T18:25:48+09:00",
+  "attempted_at": "2026-12-16T18:25:48+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_003.html",
-    "mofa_updated": "2026/12/16 00:01:04",
+    "mofa_updated": "2026/12/16 18:05:57",
     "mofa_code": "0082",
     "notices": [
+      {
+        "date": "2026-12-16",
+        "title": "北朝鮮による未詳の発射体発射",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169582",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "北朝鮮による未詳の発射体発射（第１報）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169580",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-10",
         "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射について(第2報)",
@@ -29,18 +41,6 @@
         "date": "2026-12-10",
         "title": "北朝鮮によるミサイル発射（第２報）",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169491",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "北朝鮮による未詳の発射体発射（第１報）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169490",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "北朝鮮によるミサイル発射（第１報）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169489",
         "kind": "領事メール"
       }
     ],
