@@ -2,45 +2,45 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-18T09:12:13+09:00",
-  "attempted_at": "2026-12-18T09:12:13+09:00",
+  "updated_at": "2026-12-19T09:05:47+09:00",
+  "attempted_at": "2026-12-19T09:05:47+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/12/18 09:03:52",
+    "mofa_updated": "2026/12/19 08:58:15",
     "mofa_code": "0033",
     "notices": [
       {
-        "date": "2026-12-15",
-        "title": "海外安全対策情報【フランス】　2026年7月～9月",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169559",
+        "date": "2026-12-19",
+        "title": "12月19日のデモに関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169630",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-09",
-        "title": "ロニー・スー・ボワ市所在の水泳施設における火災発生",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169471",
+        "date": "2026-12-19",
+        "title": "（訂正・再送）12月19日のデモに関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169628",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-09",
-        "title": "年末年始期間中の領事窓口・２０２７年（令和９年の）休館日等のご案内",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169468",
+        "date": "2026-12-19",
+        "title": "12月19日のデモ等に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169626",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-07",
-        "title": "年末年始期間中の当館業務・２０２７年（令和９年の）休館日等のご案内",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169426",
+        "date": "2026-12-19",
+        "title": "12月19日のデモに関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169624",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-04",
-        "title": "年末年始期間中の当館業務・２０２７年（令和９年の）休館日等のご案内",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169376",
+        "date": "2026-12-19",
+        "title": "１２月１９日（土）に予定されているストライキ・デモ等に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169623",
         "kind": "領事メール"
       }
     ],
