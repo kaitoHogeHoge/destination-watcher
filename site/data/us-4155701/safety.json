@@ -2,17 +2,35 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-21T09:11:54+09:00",
-  "attempted_at": "2026-12-21T09:11:54+09:00",
+  "updated_at": "2026-12-22T11:33:24+09:00",
+  "attempted_at": "2026-12-22T11:33:24+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/21 08:56:54",
+    "mofa_updated": "2026/12/22 11:16:53",
     "mofa_code": "1000",
     "notices": [
+      {
+        "date": "2026-12-22",
+        "title": "米国行き国際線航空機搭乗者に対するコンゴ民主共和国滞在歴の有無に関する宣誓書提出義務について（２０２７年３月１８日まで期限延長）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169663",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-22",
+        "title": "【注意喚起】年末年始の安全対策等について",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169662",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "【お知らせ】北マリアナ諸島への渡航に際しての税関申告方法について",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169642",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-12",
         "title": "【注意喚起】年末年始の安全対策",
@@ -23,24 +41,6 @@
         "date": "2026-12-11",
         "title": "ホリデーシーズンにおける安全対策等",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169514",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-03",
-        "title": "【注意喚起】G20首脳会合開催に伴う交通規制及び交通渋滞への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169352",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
         "kind": "領事メール"
       }
     ],
