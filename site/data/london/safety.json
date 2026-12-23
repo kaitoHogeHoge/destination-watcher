@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-22T11:33:24+09:00",
-  "attempted_at": "2026-12-22T11:33:24+09:00",
+  "updated_at": "2026-12-23T10:01:42+09:00",
+  "attempted_at": "2026-12-23T10:01:42+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_154.html",
-    "mofa_updated": "2026/12/22 11:17:51",
+    "mofa_updated": "2026/12/23 09:52:46",
     "mofa_code": "0044",
     "notices": [
       {
