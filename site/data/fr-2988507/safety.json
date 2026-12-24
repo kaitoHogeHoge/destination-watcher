@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-23T10:01:42+09:00",
-  "attempted_at": "2026-12-23T10:01:42+09:00",
+  "updated_at": "2026-12-24T10:09:54+09:00",
+  "attempted_at": "2026-12-24T10:09:54+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/12/23 09:53:19",
+    "mofa_updated": "2026/12/24 09:48:47",
     "mofa_code": "0033",
     "notices": [
+      {
+        "date": "2026-12-23",
+        "title": "仏領ポリネシアにおけるサイクロン「Zita（ジータ）」の接近について",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169689",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-19",
         "title": "12月19日のデモに関する注意喚起",
@@ -35,12 +41,6 @@
         "date": "2026-12-19",
         "title": "12月19日のデモに関する注意喚起",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169624",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-19",
-        "title": "１２月１９日（土）に予定されているストライキ・デモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169623",
         "kind": "領事メール"
       }
     ],

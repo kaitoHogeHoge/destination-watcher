@@ -2,8 +2,8 @@
   "source": "exchange",
   "provider": "frankfurter",
   "status": "ok",
-  "updated_at": "2026-12-23T10:01:42+09:00",
-  "attempted_at": "2026-12-23T10:01:42+09:00",
+  "updated_at": "2026-12-24T10:09:54+09:00",
+  "attempted_at": "2026-12-24T10:09:54+09:00",
   "error": null,
   "data": {
     "currency": "USD",
@@ -1155,6 +1155,10 @@
       {
         "date": "2026-12-22",
         "jpy": 161.68
+      },
+      {
+        "date": "2026-12-23",
+        "jpy": 161.76
       }
     ]
   },

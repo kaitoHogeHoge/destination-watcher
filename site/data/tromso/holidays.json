@@ -2,8 +2,8 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-23T10:01:42+09:00",
-  "attempted_at": "2026-12-23T10:01:42+09:00",
+  "updated_at": "2026-12-24T10:09:54+09:00",
+  "attempted_at": "2026-12-24T10:09:54+09:00",
   "error": null,
   "data": {
     "holidays": [
@@ -71,6 +71,11 @@
         "date": "2027-05-17",
         "local_name": "Andre pinsedag",
         "name": "Whit Monday"
+      },
+      {
+        "date": "2027-12-24",
+        "local_name": "Julaften",
+        "name": "Christmas Eve"
       }
     ]
   },
