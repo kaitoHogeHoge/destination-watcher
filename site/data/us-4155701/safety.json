@@ -2,17 +2,29 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-24T10:09:54+09:00",
-  "attempted_at": "2026-12-24T10:09:54+09:00",
+  "updated_at": "2026-12-25T10:04:41+09:00",
+  "attempted_at": "2026-12-25T10:04:41+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/24 09:47:01",
+    "mofa_updated": "2026/12/25 09:51:56",
     "mofa_code": "1000",
     "notices": [
+      {
+        "date": "2026-12-25",
+        "title": "【注意喚起】悪天候への警戒について：マサチューセッツ州周辺",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169747",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "【お知らせ】米国内における外国人の住所変更報告義務の明確化",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169738",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-24",
         "title": "【注意喚起】年末年始に向けたイベント等における安全対策（令和８年１２月２３日）",
@@ -29,18 +41,6 @@
         "date": "2026-12-24",
         "title": "注意喚起：クリスマス、年末年始における安全対策",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169710",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "【注意喚起】クリスマスや年末年始における安全対策等",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169681",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-23",
-        "title": "【重要】注意喚起：米国に３０日以上滞在する外国人の住所変更の届出義務について",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169679",
         "kind": "領事メール"
       }
     ],

@@ -2,8 +2,8 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-24T10:09:54+09:00",
-  "attempted_at": "2026-12-24T10:09:54+09:00",
+  "updated_at": "2026-12-25T10:04:41+09:00",
+  "attempted_at": "2026-12-25T10:04:41+09:00",
   "error": null,
   "data": {
     "holidays": [
@@ -51,6 +51,11 @@
         "date": "2027-10-03",
         "local_name": "Tag der Deutschen Einheit",
         "name": "German Unity Day"
+      },
+      {
+        "date": "2027-12-25",
+        "local_name": "Erster Weihnachtstag",
+        "name": "Christmas Day"
       }
     ]
   },
