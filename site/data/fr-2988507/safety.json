@@ -2,46 +2,46 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-25T10:04:41+09:00",
-  "attempted_at": "2026-12-25T10:04:41+09:00",
+  "updated_at": "2026-12-26T09:54:23+09:00",
+  "attempted_at": "2026-12-26T09:54:23+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_170.html",
-    "mofa_updated": "2026/12/25 09:53:39",
+    "mofa_updated": "2026/12/26 09:33:19",
     "mofa_code": "0033",
     "notices": [
       {
-        "date": "2026-12-23",
-        "title": "仏領ポリネシアにおけるサイクロン「Zita（ジータ）」の接近について",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169689",
+        "date": "2026-12-26",
+        "title": "銃撃事件の発生（ヴィルジュイフ市）",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169759",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-19",
-        "title": "12月19日のデモに関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169630",
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-19",
-        "title": "（訂正・再送）12月19日のデモに関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169628",
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
         "kind": "領事メール"
       },
       {
-        "date": "2026-12-19",
-        "title": "12月19日のデモ等に関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169626",
-        "kind": "領事メール"
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "広域・スポット情報"
       },
       {
-        "date": "2026-12-19",
-        "title": "12月19日のデモに関する注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169624",
-        "kind": "領事メール"
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "広域・スポット情報"
       }
     ],
     "links": [

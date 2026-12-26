@@ -2,16 +2,11 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-25T10:04:41+09:00",
-  "attempted_at": "2026-12-25T10:04:41+09:00",
+  "updated_at": "2026-12-26T09:54:23+09:00",
+  "attempted_at": "2026-12-26T09:54:23+09:00",
   "error": null,
   "data": {
     "holidays": [
-      {
-        "date": "2026-12-25",
-        "local_name": "Erster Weihnachtstag",
-        "name": "Christmas Day"
-      },
       {
         "date": "2026-12-26",
         "local_name": "Zweiter Weihnachtstag",
@@ -56,6 +51,11 @@
         "date": "2027-12-25",
         "local_name": "Erster Weihnachtstag",
         "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "local_name": "Zweiter Weihnachtstag",
+        "name": "St. Stephen's Day"
       }
     ]
   },

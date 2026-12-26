@@ -2,45 +2,45 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-25T10:04:41+09:00",
-  "attempted_at": "2026-12-25T10:04:41+09:00",
+  "updated_at": "2026-12-26T09:54:23+09:00",
+  "attempted_at": "2026-12-26T09:54:23+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_003.html",
-    "mofa_updated": "2026/12/25 09:51:00",
+    "mofa_updated": "2026/12/26 09:31:02",
     "mofa_code": "0082",
     "notices": [
+      {
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "領事メール"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "広域・スポット情報"
+      },
+      {
+        "date": "2026-12-25",
+        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
+        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
+        "kind": "広域・スポット情報"
+      },
       {
         "date": "2026-12-22",
         "title": "韓国における年末年始の各種事故防止等について",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169672",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "北朝鮮による未詳の発射体発射",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169582",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "北朝鮮による未詳の発射体発射（第１報）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169580",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "北朝鮮からの弾道ミサイルの可能性があるものの発射について(第2報)",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169493",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-10",
-        "title": "北朝鮮による弾道ミサイルの可能性があるものの発射（第２報）",
-        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169492",
         "kind": "領事メール"
       }
     ],
