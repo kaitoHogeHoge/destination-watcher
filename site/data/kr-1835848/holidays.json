@@ -2,8 +2,8 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-26T09:54:23+09:00",
-  "attempted_at": "2026-12-26T09:54:23+09:00",
+  "updated_at": "2026-12-27T09:22:01+09:00",
+  "attempted_at": "2026-12-27T09:22:01+09:00",
   "error": null,
   "data": {
     "holidays": [
@@ -86,6 +86,11 @@
         "date": "2027-10-11",
         "local_name": "한글날",
         "name": "Hangul Day"
+      },
+      {
+        "date": "2027-12-27",
+        "local_name": "크리스마스",
+        "name": "Christmas Day"
       }
     ]
   },
