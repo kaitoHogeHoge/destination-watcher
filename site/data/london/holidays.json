@@ -2,8 +2,8 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-27T09:22:01+09:00",
-  "attempted_at": "2026-12-27T09:22:01+09:00",
+  "updated_at": "2026-12-28T09:34:40+09:00",
+  "attempted_at": "2026-12-28T09:34:40+09:00",
   "error": null,
   "data": {
     "holidays": [
@@ -46,6 +46,11 @@
         "date": "2027-12-27",
         "local_name": "Christmas Day",
         "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-28",
+        "local_name": "Boxing Day",
+        "name": "St. Stephen's Day"
       }
     ]
   },
