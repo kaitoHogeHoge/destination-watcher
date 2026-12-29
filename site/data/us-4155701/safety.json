@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-28T09:34:40+09:00",
-  "attempted_at": "2026-12-28T09:34:40+09:00",
+  "updated_at": "2026-12-29T12:28:46+09:00",
+  "attempted_at": "2026-12-29T12:28:46+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/28 09:11:48",
+    "mofa_updated": "2026/12/29 12:01:50",
     "mofa_code": "1000",
     "notices": [
+      {
+        "date": "2026-12-29",
+        "title": "米国によるキューバに対する軍事行動の開始に伴う注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169797",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-25",
         "title": "【注意喚起】悪天候への警戒について：マサチューセッツ州周辺",
@@ -36,12 +42,6 @@
         "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
         "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-25",
-        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
-        "kind": "広域・スポット情報"
       }
     ],
     "links": [

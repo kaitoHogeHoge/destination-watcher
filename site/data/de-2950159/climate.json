@@ -2,8 +2,8 @@
   "source": "climate",
   "provider": "open-meteo",
   "status": "ok",
-  "updated_at": "2026-11-28T12:05:32+09:00",
-  "attempted_at": "2026-11-28T12:05:32+09:00",
+  "updated_at": "2026-12-29T12:28:46+09:00",
+  "attempted_at": "2026-12-29T12:28:46+09:00",
   "error": null,
   "data": {
     "period": "2016〜2025年の平均",
@@ -28,13 +28,13 @@
       },
       {
         "month": 4,
-        "temp": 9.5,
+        "temp": 9.6,
         "precip": 31.6,
         "daylight": 14.0
       },
       {
         "month": 5,
-        "temp": 14.5,
+        "temp": 14.6,
         "precip": 41.1,
         "daylight": 15.8
       },
@@ -46,7 +46,7 @@
       },
       {
         "month": 7,
-        "temp": 19.9,
+        "temp": 20.0,
         "precip": 75.6,
         "daylight": 16.3
       },
@@ -64,13 +64,13 @@
       },
       {
         "month": 10,
-        "temp": 11.2,
+        "temp": 11.3,
         "precip": 54.5,
         "daylight": 10.6
       },
       {
         "month": 11,
-        "temp": 5.6,
+        "temp": 5.7,
         "precip": 45.8,
         "daylight": 8.7
       },
