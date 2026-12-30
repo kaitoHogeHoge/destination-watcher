@@ -2,17 +2,23 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-29T12:28:46+09:00",
-  "attempted_at": "2026-12-29T12:28:46+09:00",
+  "updated_at": "2026-12-30T10:46:20+09:00",
+  "attempted_at": "2026-12-30T10:46:20+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_221.html",
-    "mofa_updated": "2026/12/29 12:01:50",
+    "mofa_updated": "2026/12/30 10:31:48",
     "mofa_code": "1000",
     "notices": [
+      {
+        "date": "2026-12-30",
+        "title": "南カリフォルニアにおける嵐に関する注意喚起",
+        "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169806",
+        "kind": "領事メール"
+      },
       {
         "date": "2026-12-29",
         "title": "米国によるキューバに対する軍事行動の開始に伴う注意喚起",
@@ -29,12 +35,6 @@
         "date": "2026-12-25",
         "title": "【お知らせ】米国内における外国人の住所変更報告義務の明確化",
         "url": "https://www.anzen.mofa.go.jp/od/ryojiMailDetail.html?keyCd=169738",
-        "kind": "領事メール"
-      },
-      {
-        "date": "2026-12-25",
-        "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
         "kind": "領事メール"
       },
       {
