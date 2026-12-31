@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2026-12-30T10:46:20+09:00",
-  "attempted_at": "2026-12-30T10:46:20+09:00",
+  "updated_at": "2026-12-31T10:30:06+09:00",
+  "attempted_at": "2026-12-31T10:30:06+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_166.html",
-    "mofa_updated": "2026/12/30 10:33:12",
+    "mofa_updated": "2026/12/31 10:18:34",
     "mofa_code": "0047",
     "notices": [
       {
@@ -36,12 +36,6 @@
         "title": "【犬・猫を飼っている皆様へ】急な帰国の場合でもペットの犬・猫を連れて帰るために！",
         "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C057.html",
         "kind": "広域・スポット情報"
-      },
-      {
-        "date": "2026-12-01",
-        "title": "年末年始を利用して海外に渡航される方への注意喚起",
-        "url": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
-        "kind": "領事メール"
       }
     ],
     "links": [
