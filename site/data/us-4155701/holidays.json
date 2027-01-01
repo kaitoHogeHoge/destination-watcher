@@ -2,8 +2,8 @@
   "source": "holidays",
   "provider": "nager-date",
   "status": "ok",
-  "updated_at": "2026-12-31T10:30:06+09:00",
-  "attempted_at": "2026-12-31T10:30:06+09:00",
+  "updated_at": "2027-01-01T10:47:16+09:00",
+  "attempted_at": "2027-01-01T10:47:16+09:00",
   "error": null,
   "data": {
     "holidays": [
@@ -61,6 +61,11 @@
         "date": "2027-12-24",
         "local_name": "Christmas Day",
         "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-31",
+        "local_name": "New Year's Day",
+        "name": "New Year's Day"
       }
     ]
   },
