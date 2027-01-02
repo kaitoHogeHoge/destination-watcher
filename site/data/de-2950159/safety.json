@@ -2,15 +2,15 @@
   "source": "safety",
   "provider": "mofa",
   "status": "ok",
-  "updated_at": "2027-01-01T10:47:16+09:00",
-  "attempted_at": "2027-01-01T10:47:16+09:00",
+  "updated_at": "2027-01-02T10:49:18+09:00",
+  "attempted_at": "2027-01-02T10:49:18+09:00",
   "error": null,
   "data": {
     "level": 0,
     "infection_level": 0,
     "title": "",
     "url": "https://www.anzen.mofa.go.jp/info/pcinfectionspothazardinfo_165.html",
-    "mofa_updated": "2027/01/01 10:28:29",
+    "mofa_updated": "2027/01/02 10:28:09",
     "mofa_code": "0049",
     "notices": [
       {
